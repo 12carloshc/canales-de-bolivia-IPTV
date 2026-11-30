@@ -552,5 +552,11 @@ nuevas versiones de las mismas estables.
 -Se corrigio enlaces para reproductor externo vlc.
 -Se agregaron mas miniaturas para los nuevos canales.
 
+=========  Lunes 30 noviembre 2026 ==============
+-Se agrego señal canal de RED UNO la paz como señal de prueba.
+-Se agregaron canales premium señal de prueba.
+-Se agregaron mas imagenes ico para miniaturas.
+-Se corriguio enlaces globales.
+
 
 

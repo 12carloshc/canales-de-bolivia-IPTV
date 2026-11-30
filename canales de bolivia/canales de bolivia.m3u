@@ -1,7 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="RED UNO BOLIVIA" tvg-logo="https://i.postimg.cc/vH36hTf6/RUNOlapaz.jpg" group-title="CANALES DE BOLIVIA",RED UNO LPZ
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(YucRwcNCZKto58AA2-5YS03E-zejaoT1AZ1KaWQHsdkPF04E4f3DHUlS2SR7OnKwVkrBhJtbPt3y3-AnSA318mqh7rLDSTwC1Sx8ch1bVJYhp6wiBoR3bc5JOlu6qT3ecaV-ksQhtej8wP152V2Dlyz-LVCNWi_BuTZCg8LMquSu8dMh77bO7J6LyR5C9ChV)/cloud/3/xbrsofi/d/live-aac-128.m3u8
+#EXTINF:-1 tvg-id="RED UNO BOLIVIA" tvg-logo="https://i.ibb.co/q1DKLZf/RED-UNO-X-LA-PAZ-HD.jpg" group-title="CANALES DE BOLIVIA",RED UNO LPZ
+https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
 
 #EXTINF:-1 tvg-id="UNITEL BOLIVIA" tvg-logo="https://i.postimg.cc/2jZjpqLT/03unitelsd.jpg" group-title="CANALES DE BOLIVIA",UNITEL LP
 https://csc-axs-edge01.sensa.com.ar/live/eds/UnitelLPZ/live_dash_cld/UnitelLPZ.mpd
@@ -39,17 +39,17 @@ https://castv10.plugstreaming.com:19360/redtv/1080p.m3u8
 #EXTINF:-1 tvg-id="F10" tvg-logo="https://i.ibb.co/ggkqLnh/F10-HD.jpg" group-title="CANALES DE BOLIVIA",F10 HD
 https://tv2.bitstreaming.net:3235/multi_live/play_720.m3u8
 
-#EXTINF:-1 tvg-id="F10" tvg-logo="https://i.ibb.co/ggkqLnh/F10-HD.jpg" group-title="CANALES DE BOLIVIA",F10 SD
+#EXTINF:-1 tvg-id="F10" tvg-logo="https://i.ibb.co/9HWXgTXy/F10-SD.jpg" group-title="CANALES DE BOLIVIA",F10 SD
 https://tv2.bitstreaming.net:3235/multi_live/play_480.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/XkWwQH5/ABYA-YALA-HD.jpg" group-title="CANALES DE BOLIVIA",ABY AYALA TV HD
 https://seo.tv.bo/hls/AbyaYala.m3u8
 
 #EXTINF:-1 tvg-id="GIGAVISION" tvg-logo="https://i.postimg.cc/VNCqJJcv/Gigvlpz01.jpg" group-title="CANALES DE BOLIVIA",RED GIGAVISION LPZ HD
-https://tv2.bitstreaming.net:3576/live/gigavisionlplive.m3u8
+https://tv2.bitstreaming.net:3576/live/gigavisionlplive_720p.m3u8
 
 #EXTINF:-1 tvg-id="GIGAVISION" tvg-logo="https://i.postimg.cc/wM6L4FRR/Gigvscz02.jpg" group-title="CANALES DE BOLIVIA",RED GIGAVISION SCZ HD
-https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8
+https://tv.bitstreaming.net:3348/live/gigavisionlive_720p.m3u8
 
 #EXTINF:-1 tvg-id="PALENQUE TV" tvg-logo="https://i.postimg.cc/LXzt1qSF/palenque-tv-hd.jpg" group-title="CANALES DE BOLIVIA",PALENQUE TV HD
 https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8
@@ -85,7 +85,7 @@ https://tv.mediacp.eu:8081/coraltv/tracks-v1a1/mono.ts.m3u8
 https://ares.disfrutaenlared.com:1936/redcctv/redcctv/chunklist_w2098818106.m3u8
 
 #EXTINF:-1 tvg-id="BOLIVIA MIX" tvg-logo="https://i.ibb.co/6RbWMwMx/65Mixbo.jpg" group-title="CANALES DE BOLIVIA",BOLIVIA MIX TV HD
-https://183.giatvcdn.com/giatv/giatv-NEOMIXHD/NEOMIXHD/chunks.m3u8
+https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8
 
 #EXTINF:-1 tvg-id="BOLIVIA MIX" tvg-logo="https://i.postimg.cc/ZR2B7x2X/PMHD.jpg" group-title="CANALES DE BOLIVIA",UNIFRANZ TV HD
 https://live.enhdtv.com:8081/8192/tracks-v1a1/mono.m3u8
@@ -144,8 +144,11 @@ https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/G40kMv58/mx-AN45.jpg" group-title="CANALES PREMIUM HD",MAX ANIME HD
 https://cdnlive.klicgo.net/maxanime/live/chunklist_w2134261562.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/sp3cHNyh/FAN-POP-HD.jpg" group-title="CANALES PREMIUM HD",ENERGEEK HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nxG3XrT/ANIMtr45.jpg" group-title="CANALES PREMIUM HD",TATAL ANIME HD
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dw56S2Qj/animeboc412.jpg" group-title="CANALES PREMIUM HD",TATAL TV HD
+https://183.giatvcdn.com/giatv/giatv-TALTALTVHD/TALTALTVHD/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QxdxvYcB/RETRO-MAGICO-HD.jpg" group-title="CANALES PREMIUM HD",RETROMAGICO HD
 https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/chunks.m3u8
@@ -225,7 +228,7 @@ https://183.giatvcdn.com/giatv/giatv-kpoptvplay/kpoptvplay/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/wWFSQjq/OLD-HITS-HD.jpg" group-title="MUSICALES",OLDIES HITS HD
 https://video07.logicahost.com.br/oldieshits/oldieshits/main_stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZR2B7x2X/PMHD.jpg" group-title="MUSICALES",ROCK TV HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SwDV0V3q/ROC463z.jpg" group-title="MUSICALES",ROCK TV HD
 https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb_output_0.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/qCgTv0M/REWIND-HD.jpg" group-title="MUSICALES",REWIND MUSIC HD

@@ -1,26 +1,16 @@
-----FECHA DE ACTUALIZACION 31 OCTUBRE 2025----
+----FECHA DE ACTUALIZACION 28 NOVIEMBRE 2026----
 **********************************************
 **********************************************
-----------LISTA DEL HOST GITLAB---------------
+----------LISTA DEL HOST GITHUB---------------
 ==============================================
 
-***** url A :  https://bit.ly/4oG0YQP ********
-***** url B :  https://bit.ly/47x5HNH ********
-***** url C :  https://bit.ly/4oG0YQP ********(PASTEBIN)
+***** url A :  https://bit.ly/3SSucwl ********
+***** url B :  https://bit.ly/3BXpHcF ********
+***** url C :  https://bit.ly/48aacgO ********
 
 ______________________________________________
 
 **********************************************
------------LISTA DEL HOST GITHUB--------------
-**********************************************
-***** url A :  https://bit.ly/3SSucwl ********
-***** url B :  https://bit.ly/3BXpHcF ********
-***** url C :  https://bit.ly/48aacgO ********
-***** url D :  https://bit.ly/3DXniDL ********
-**********************************************
-        ******************************
-        ******************************
-----------------------------------------------
-**********************************************
-reproductor recomendado:  IPTV PRO, con el reproductor externo MX PLAYER PRO.
-y para la seccion de (CANALES DE BOLIVIA VLC), abrir esos canales con el reproductor VLC.
+-Reproductores recomendados:  IPTV PRO, IPTV SMARTER PLAYER, EXTREME IPTV.
+-Para la seccion de (CANALES DE BOLIVIA VLC), abrir esos canales con el reproductor VLC.
+

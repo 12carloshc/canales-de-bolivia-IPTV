@@ -6,13 +6,13 @@
 - <img src="https://i.postimg.cc/rpBvjp1h/git-Aico.png" width="25"/> **Url lista B**: https://bit.ly/3BXpHcF
 - <img src="https://i.postimg.cc/rpBvjp1h/git-Aico.png" width="25"/> **Url lista C Para Kodi**: https://bit.ly/48aacgO
 - **Nota**: Enlaces fijos de GITHUB como antes para dinamizar las actualizaciones en sus horarios.
-### PROYECTO DE CANALES DIGITALES DE BOLIVIA 2022-2025
+### PROYECTO DE CANALES DIGITALES DE BOLIVIA 2022-2026
 ![](https://i.ibb.co/4ZtfLChQ/cabeza01.png)
 
 ![](https://i.ibb.co/ymB7mXBL/01EST.png)
 ### CANALES DIGITALES DE BOLIVIA 
 ![](https://i.postimg.cc/X7sZNxDG/01BOL.png)![](https://i.ibb.co/v6yjnH0F/chbol.png)![](https://i.postimg.cc/tTfjmZBB/03BOL.png)
-- Fecha de actualizacion:  **26 noviembre 2026** canales en vivo de bolivia
+- Fecha de actualizacion:  **30 noviembre 2026** canales en vivo de bolivia
 - **correccion de señales locales y internacionales, los canales: bolivision, unitel, seo tv, abyayala tv, ya no tienen señal abierta, Nota: Se agrego aplicativos opcionales para ver tv premium**
 - **se agregaron nuevos canales premium (señal de prueba)**
 
