@@ -558,5 +558,12 @@ nuevas versiones de las mismas estables.
 -Se agregaron mas imagenes ico para miniaturas.
 -Se corriguio enlaces globales.
 
+=========  Miercoles 02 diciembre 2026 ==============
+-Se agregaron mas canales canales premium (señales de prueba)
+-Se corriguio enlaces de red uno, atb, de la seccion VLC  bolivia.
+-Se coloco señales de prueba de RED UNO BOLIVIA Y ATB.
+-Correccion de urls offline.
+-Se reparo enlace del canal HISPAN TV.
+
 
 
