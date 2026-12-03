@@ -565,5 +565,13 @@ nuevas versiones de las mismas estables.
 -Correccion de urls offline.
 -Se reparo enlace del canal HISPAN TV.
 
+=========  jueves 03 diciembre 2026 ==============
+-Se quito enlaces de RED UNO BOLIVIA por no ser compatibles, solo se pueden ver en la seccion  VLC BOLIVIA, con el reproductor externo
+vlc-
+-Se corriguio enlaces de canales premium.
+-Se agregaron mas canales premium.
+-Se agregaron mas iconos de las miniaturas de canales.
+-Se actualizo aplicativo de tv premium X CHOPER TV-NF a la version v4.35.2-03 dic 2026.
+
 
 

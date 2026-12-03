@@ -41,7 +41,7 @@
   </tr>
   <tr>
     <td><img src="https://i.ibb.co/9kPB2gtV/Cxupergold.png" width="39"/></td>
-    <td>X_upertv</td>
+    <td>X_chopertv</td>
     <td>1423933</td>
     <td>4484382</td>
   </tr>
@@ -141,16 +141,17 @@ usar los DNS de cloudflare en las opciones de red tanto del router como del tv b
 * <img src="https://i.postimg.cc/jd6DkRVj/offl01AA.png" width="65"/> **RTP LA PAZ** señal de origen no estable, con problemas desde que actualizo su pagina web en diciembre 2024.
 * <img src="https://i.postimg.cc/mkYgqy50/offl01AAb.png" width="65"/> **SEO TV, TV OFF, ABYA YALA TV** señales que cambian constantemente de url, asi que usan enlaces dinamicos.
 * <img src="https://i.postimg.cc/HLrsHgNj/offl01AAcc.png" width="65"/> **UNITEL, RED UNO, ATB, BTV BOLIVIA** las señales no transmiten 24/7 y usan URL'S dinamicas, por lo cual no se pueden colocar como enlaces fijos.
-* <img src="https://i.postimg.cc/pXPWr87M/Off0linee.png" width="65"/> **CADENA A** dejo de tener señal por streaming y esta offline desde inicios del 2025.
+* <img src="https://i.postimg.cc/brsR9dV2/offl01AAhh1.png" width="65"/> **CADENA A** mejoro su señal desde marzo 2026, pero no transmite 24/7.
+* <img src="https://i.postimg.cc/pXPWr87M/Off0linee.png" width="65"/> **BOLIVISION** dejo de tener señal por streaming habierta desde febrero 2026, solo se lo puede ver por su pagia web, o su app oficial.
+* <img src="https://i.postimg.cc/pXPWr87M/Off0linee.png" width="65"/> **UNITEL** dejo de tener señal por streaming HABIERTA desde el marzo 2026, solo se puede ver su señal en vivo desde su web.
 * <img src="https://i.postimg.cc/mkYgqy50/offl01AAb.png" width="65"/> **RED GIGAVISION** sus señales no mantienen transmision 24/7.
 * <img src="https://i.postimg.cc/pXPWr87M/Off0linee.png" width="65"/> **DTV NOTICIAS** dejo de transmitir por streaming desde 2025, por lo cual esta offline.
 * <img src="https://i.postimg.cc/yYpMKZC3/offl01AAffdd.png" width="65"/> **PAT** ambas señales presentan problemas recurrentes de inestabilidad o señal offline desde 2024.
-* <img src="https://i.postimg.cc/jd6DkRVj/offl01AA.png" width="65"/> **PACEÑISIMA TV** de momento a otro deja de emitir por streming y cambia de url sin previo aviso.
 * <img src="https://i.postimg.cc/Dy0Nxw4q/offl01AAeee.png" width="65"/> **CANALES PEQUEÑOS** estos canales al ser nuevos o tener audiencias bajas, contratan servicios por streaming de calidad baja, por lo cual presentaran siempre problemas decarga de buffer y inestabilidad.
 * <img src="https://i.postimg.cc/mkYgqy50/offl01AAb.png" width="65"/> **PALENQUE TV** la señal se origen no esta online 24/7, como tambien presenta problemas de origen de inestablidad y carga de buffer lenta.
 * <img src="https://i.postimg.cc/wT1Wh4nm/offl01AAg.png" width="65"/> **ZURACA TV** la calidad de señal y servidor son buenas, solo se apaga algunas horas una vez a la semana pero en lo general su servidor es estable de buena calidad.
-* <img src="https://i.postimg.cc/brsR9dV2/offl01AAhh1.png" width="65"/> **RED BOLIVISION** las señales en lo general son estables, con algun que otro dia se saturan por sobrepasar su limite de usuarios.
-* <img src="https://i.postimg.cc/mkYgqy50/offl01AAb.png" width="65"/> **XTO TELEVISION** El enlace url es DM, por lo cual incompatible con la mayoria de reproductores.
+* <img src="https://i.postimg.cc/wT1Wh4nm/offl01AAg.png" width="65"/> **PACEÑISIMA TV** la calidad de señal y servidor son buenas mejoro bastante, solo no esta online 24/7.
+* <img src="https://i.postimg.cc/brsR9dV2/offl01AAhh1.png" width="65"/> **XTO TELEVISION** El enlace url es DM, pero actualizo su transmision es mas estable, y los reproductores iptv actualizaron sus codecs para mejor compatibilidad.
 
 <img src="https://i.postimg.cc/bNHKQLpV/s-US01PRO.png" width="300"/>
 <div style="display: flex;">
