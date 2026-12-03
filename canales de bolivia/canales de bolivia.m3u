@@ -55,7 +55,7 @@ https://tv.bitstreaming.net:3348/live/gigavisionlive_720p.m3u8
 https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8
 
 #EXTINF:-1 tvg-id="PACEÑISIMA TV" tvg-logo="https://i.postimg.cc/vHX89Zyg/PTV-HD.jpg" group-title="CANALES DE BOLIVIA",PACEÑISIMA TV HD
-https://183.giatvcdn.com/giatv/giatv-PTVonLINE/PTVonLINE/chunks.m3u8
+https://tv3.bitstreaming.net/live/ptv-bolivia.m3u8
 
 #EXTINF:-1 tvg-id="PACEÑISIMA TV" tvg-logo="https://i.postimg.cc/1z622f5R/1ztvhd.jpg" group-title="CANALES DE BOLIVIA",ZURACA TV HD
 https://tv3.bitstreaming.net:3680/zuracatvlive/zuracatvlive.m3u8
@@ -107,6 +107,9 @@ https://www.dailymotion.com/video/xbzwtyy
 
 #EXTINF:-1 tvg-id="UNITEL" tvg-logo="https://i.postimg.cc/Y06y7NgW/ATB-BOLIVIA-HD.jpg" group-title="VLC BOLIVIA",ATB BOLIVIA HD
 https://www.dailymotion.com/video/x84eirw
+
+#EXTINF:-1 tvg-id="UNITEL" tvg-logo="https://i.ibb.co/dpMjSSR/ATB-CBBA-HD.jpg" group-title="VLC BOLIVIA",ATB CBBA HD
+https://www.dailymotion.com/video/x89sfvo
 
 #EXTINF:-1 tvg-id="UNITEL" tvg-logo="https://i.postimg.cc/QxmZpWDL/T-sr-Vlc08.jpg" group-title="VLC BOLIVIA",TELESUR HD
 https://www.dailymotion.com/video/x82ug5r
@@ -163,7 +166,7 @@ https://183.giatvcdn.com/giatv/giatv-wowmovies/wowmovies/chunks.m3u8
 https://run-rt-es.otteravision.com/run/rt_es/rt_es_720p_high.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/gZ254VNq/Rncr.jpg" group-title="CANALES PREMIUM HD",RUNTIME CRIMEN HD
-https://stream.ads.ottera.tv/cl/261202dc8akomevuis73bnukjg/854x480_1355200_2_f.m3u8?
+https://run-rucrl.otteravision.com/run/rucrl/rucrl_720.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/5k6N9Sg/DW-ESPA-OL-FHD-02.jpg" group-title="NOTICIAS Y DOCUMENTALES",DW ESPAÑOL FHD
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8
@@ -258,8 +261,11 @@ https://d38e11bvtr8xdq.cloudfront.net/Vevo70sand80s_GBwebvtt.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZR2B7x2X/PMHD.jpg" group-title="MUSICALES",V CLASSIC TV HD
 https://5eaccbab48461.streamlock.net:1936/8076/8076/chunklist_w104440100.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZR2B7x2X/PMHD.jpg" group-title="MUSICALES",CLASSIC ART´s HD
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master_480p30.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Ht6Tyck/retroplushd.jpg" group-title="MUSICALES",RECUERDOS RETRO HD
-https://panel.tvstream.cl:1936/8034/8034/chunklist_w1024696094.m3u8
+https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/TqYccqqs/ETERNAL-METAL-HD.jpg" group-title="MUSICALES",ETERNAL METAL HD
 https://stmv7.voxtvhd.com.br/eternaltv/eternaltv/playlist.m3u8
@@ -272,6 +278,9 @@ https://vdochile.com:3182/stream/play.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Q7FJCXFZ/th80.jpg" group-title="MUSICALES",THAT´S 80 HD
 https://lightning-now80s-rakuten.amagi.tv/playlist480p.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GvkBb5d/imagen-de-perfil-02.jpg" group-title="MUSICALES",THAT´S ROCK HD
+https://lightning-now90s-rakuten.amagi.tv/playlist480p.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Kj1vXvN3/SER247.jpg" group-title="CANALES PREMIUM HD",DELTA TV HD
 https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
