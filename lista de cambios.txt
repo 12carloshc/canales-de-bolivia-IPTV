@@ -578,6 +578,7 @@ vlc-
 -Se agrego señales de pruba: red uno, unitel, atb, rtp.
 -Se agregaron series a la carta de anime de prueba.
 -Se agregaron canales premium señales de prueba.
+-Los canales premum de cultura y series 24/7 son señales de prueba y pueden presentar insestabilidad.
 
 
 
