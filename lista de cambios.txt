@@ -573,5 +573,11 @@ vlc-
 -Se agregaron mas iconos de las miniaturas de canales.
 -Se actualizo aplicativo de tv premium X CHOPER TV-NF a la version v4.35.2-03 dic 2026.
 
+=========  Lunes 07 diciembre 2026 ==============
+-Se corrigio iconos de imagenes de los canales.
+-Se agrego señales de pruba: red uno, unitel, atb, rtp.
+-Se agregaron series a la carta de anime de prueba.
+-Se agregaron canales premium señales de prueba.
+
 
 
