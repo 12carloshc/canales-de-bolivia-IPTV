@@ -580,5 +580,11 @@ vlc-
 -Se agregaron canales premium señales de prueba.
 -Los canales premum de cultura y series 24/7 son señales de prueba y pueden presentar insestabilidad.
 
+=========  Miercoles 09 diciembre 2026 ==============
+-Se corriguieron iconos de imagenes de los canales.
+-Se agregaron mas peliculas a  la carta.
+-Se agregaron series a la carta.
+-Las peliculas y series a la carta su disponibilidad y estabilidad variara ya que son fuentes externas y pueden quedar offline.
+
 
 
