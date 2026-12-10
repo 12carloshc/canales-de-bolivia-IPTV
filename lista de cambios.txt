@@ -586,5 +586,9 @@ vlc-
 -Se agregaron series a la carta.
 -Las peliculas y series a la carta su disponibilidad y estabilidad variara ya que son fuentes externas y pueden quedar offline.
 
+=========  jueves 10 diciembre 2026 ==============
+-Correccion canales de CULTURA señal de prueba.
+-Correccion canales de boliva enlaces de pruea: red uno, unitel, rtp, atb
+
 
 

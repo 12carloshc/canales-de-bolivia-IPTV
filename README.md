@@ -12,7 +12,7 @@
 ![](https://i.ibb.co/ymB7mXBL/01EST.png)
 ### CANALES DIGITALES DE BOLIVIA 
 ![](https://i.postimg.cc/X7sZNxDG/01BOL.png)![](https://i.ibb.co/v6yjnH0F/chbol.png)![](https://i.postimg.cc/tTfjmZBB/03BOL.png)
-- Fecha de actualizacion:  **09 Diciembre 2026** canales en vivo de bolivia
+- Fecha de actualizacion:  **10 Diciembre 2026** canales en vivo de bolivia
 - **correccion de señales locales y internacionales, los canales: bolivision, unitel, seo tv, abyayala tv, ya no tienen señal abierta, Nota: Se agrego aplicativos opcionales para ver tv premium**
 - **se agregaron nuevos canales premium (señal de prueba), enlaces de prueva lara canala RED UNO DE BOLIVIA**
 - **se agregaron como señales de prueba canales de cultura, y mas peliculas y series a la carta**
