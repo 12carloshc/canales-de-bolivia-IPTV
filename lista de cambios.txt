@@ -590,5 +590,12 @@ vlc-
 -Correccion canales de CULTURA señal de prueba.
 -Correccion canales de boliva enlaces de pruea: red uno, unitel, rtp, atb
 
+=========  Lunes 14 diciembre 2026 ==============
+-Correccion canales premium.
+-Eliminacion de peliculas que reproducen con error.
+-Se agrego mas canales peliculas y series seccion premium.
+-Correccion de iconos de miniaturas de los canales.
+-canales de cultura presentan inestabilidad.
+
 
 

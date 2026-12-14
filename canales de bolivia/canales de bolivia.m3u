@@ -30,9 +30,6 @@ https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m
 #EXTINF:-1 tvg-id="RTP BOLIVIA" tvg-logo="https://i.postimg.cc/90MVPsZt/rtps2k.jpg" group-title="CANALES DE BOLIVIA",RTP LA PAZ HD
 https://rtp.noxun.net/hls720/stream3.m3u8
 
-#EXTINF:-1 tvg-id="RTP BOLIVIA" tvg-logo="https://i.postimg.cc/2jdkn31m/RTP-EN-VIVO-HD-0202.jpg" group-title="CANALES DE BOLIVIA",RTP LPZ HD
-http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464952
-
 #EXTINF:-1 tvg-id="TVU BOLIVIA" tvg-logo="https://i.postimg.cc/1tv6QGb3/TVU-HD-NEW-2023.jpg" group-title="CANALES DE BOLIVIA",TVU UMSA HD
 https://edge.enhdtv.com/8190/tracks-v1a1/mono.m3u8
 
@@ -177,6 +174,18 @@ https://run-rt-es.otteravision.com/run/rt_es/rt_es_720p_high.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/gZ254VNq/Rncr.jpg" group-title="CANALES PREMIUM HD",RUNTIME CRIMEN HD
 https://run-rucrl.otteravision.com/run/rucrl/rucrl_720.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bvRwRBcb/A-1mc.jpg" group-title="CANALES PREMIUM HD",AMC SERIES HD
+https://amc-amcespanol-1-us.plex.wurl.tv/4300.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZLKBJ67/Tlm-S4.jpg" group-title="CANALES PREMIUM HD",TELEMUNDO SERIES HD
+https://d3rciv7av2te5a.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/b058a729-da9f-4345-82c1-a24e9be17c5a/6.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/c4Gr7YPt/g-E2.jpg" group-title="CANALES PREMIUM HD",GRJNGO ESPAÑOL HD
+https://amogonetworx-grjngo-2-eu.plex.wurl.tv/2000.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cH8Lw4mV/w-E223.jpg" group-title="CANALES PREMIUM HD",WESTERN BOUND HD
+https://stream.ads.ottera.tv/cl/261214dcfnmfgcch6s73d3u7ag/854x480_1742400_3_f.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/5k6N9Sg/DW-ESPA-OL-FHD-02.jpg" group-title="NOTICIAS Y DOCUMENTALES",DW ESPAÑOL FHD
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8
 
@@ -219,7 +228,7 @@ https://live.presstv.co.uk/hls/hispantv_5_482/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T16tVjFT/TVP-ARGENTINA.jpg" group-title="NOTICIAS Y DOCUMENTALES",TVP ARGENTINA HD
 https://g2.mc-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3wGP087V/DPSHD.jpg" group-title="NOTICIAS Y DOCUMENTALES",ECUADOR TV HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MTNHcj8q/bolivia-hd-04.jpg" group-title="NOTICIAS Y DOCUMENTALES",ECUADOR TV HD
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HK7d7fK/ATV-PLUS-HD.jpg" group-title="NOTICIAS Y DOCUMENTALES",ATV+ HD
@@ -1018,8 +1027,6 @@ http://redworld.pro:8880/movie/cristina88382819@/EG6LMFNfTaGJ/560796.mkv
 http://redworld.pro:8880/movie/cristina88382819@/EG6LMFNfTaGJ/560797.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Viaje a las estrellas VIII: Primer Contacto (1996)" tvg-logo="http://redworld.pro:8880/images/2871b1e9f4262e381021f215dc3c1c4c.jpg" group-title="⭐️Variadas",Viaje a las estrellas VIII: Primer Contacto (1996)
 http://redworld.pro:8880/movie/cristina88382819@/EG6LMFNfTaGJ/560798.mkv
-#EXTINF:-1 tvg-id="" tvg-name="2001: Odisea del Espacio (1968)" tvg-logo="http://redworld.pro:8880/images/894606fe613f09d09b634cc0dbea5be5.jpg" group-title="⭐️HBO Max",2001: Odisea del Espacio (1968)
-http://redworld.pro:8880/movie/cristina88382819@/EG6LMFNfTaGJ/564324.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Volver al Futuro 2 (1989)" tvg-logo="http://redworld.pro:8880/images/507cc78d9951f8233c30855261e2066b.jpg" group-title="⭐️Variadas",Volver al Futuro 2 (1989)
 http://redworld.pro:8880/movie/cristina88382819@/EG6LMFNfTaGJ/560801.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Volver al Futuro 3 (1990)" tvg-logo="http://redworld.pro:8880/images/e2bb2d8cc75fbc99356e41d63b0f72bc.jpg" group-title="⭐️Variadas",Volver al Futuro 3 (1990)
